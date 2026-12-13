@@ -1,0 +1,8 @@
+# Your own vendor prices. One row per item per vendor, as you see them in game.
+# Price can be copper (158) or coins (1s 58c, 2g 5s). Lines starting with # are ignored.
+# When an item has rows here, the overlay shows the average of them, and
+# "Best: <vendor>" when one vendor pays clearly more than the average.
+# Press Ctrl+F8 in game to reload this file after editing.
+item,vendor,price
+# Basic Ampoule,Doctor Lucien Moreau,1s 70c
+# Basic Ampoule,Piro,1s 40c

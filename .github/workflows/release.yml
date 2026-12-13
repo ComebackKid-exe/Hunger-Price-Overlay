@@ -1,0 +1,51 @@
+name: Build release
+
+# Builds the Windows app and attaches it to a GitHub Release.
+# Run it by pushing a tag such as v1.0.0, or from the Actions tab ("Run workflow").
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt pyinstaller
+
+      - name: Build
+        shell: pwsh
+        run: |
+          $out = "dist\HUNGER Price Overlay"
+          python -m PyInstaller --noconfirm --clean --noconsole --name "HUNGER Price Overlay" `
+            --collect-all rapidocr_onnxruntime --collect-binaries onnxruntime `
+            --distpath dist --workpath build main.py
+          python -m PyInstaller --noconfirm --clean --onefile --console --name "Update Prices" `
+            --distpath $out --workpath build update_prices.py
+          Copy-Item -Recurse data "$out\data"
+          Copy-Item config.json, vendor_prices.csv, README.md, LICENSE, THIRD_PARTY_NOTICES.md $out
+          Compress-Archive -Path $out -DestinationPath "HUNGER-Price-Overlay-Windows.zip"
+
+      - name: Upload build (manual runs)
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: HUNGER-Price-Overlay-Windows
+          path: HUNGER-Price-Overlay-Windows.zip
+
+      - name: Publish release (tag pushes)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: HUNGER-Price-Overlay-Windows.zip
+          generate_release_notes: true

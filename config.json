@@ -1,0 +1,41 @@
+{
+  "game_window_title": "HUNGER",
+  "only_when_game_focused": true,
+  "toggle_hotkey": "F8",
+
+  "hover_delay_ms": 180,
+  "poll_ms": 60,
+  "move_tolerance_px": 6,
+
+  "ocr_scale": 0.6,
+  "region_side": 0.55,
+  "region_up": 0.30,
+  "region_down": 0.22,
+
+  "vendor_multiplier": 1.0,
+  "show_stack_total": true,
+  "show_all_vendors": false,
+
+  "overlay_position": "above",
+  "show_overlay": true,
+
+  "companion_window": true,
+  "companion_monitor": "auto",
+  "companion_always_on_top": false,
+  "companion_font_size": 11,
+
+  "inventory_total": true,
+  "inventory_interval_s": 2.5,
+  "inventory_min_score": 0.70,
+
+  "drop_sources": true,
+  "overlay_drop_sources": 1,
+  "companion_drop_sources": 5,
+  "drop_sources_hide": ["TEST", "Shop_Med_A01"],
+  "drop_sources_confirmed_only": true,
+  "search_drop_sources": 10,
+
+  "font_size": 13,
+  "opacity": 0.93,
+  "debug": false
+}

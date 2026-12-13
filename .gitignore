@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+_internal/
+
+# Data downloaded on first run (from MetaForge) - not redistributed here
+data/items.json
+data/items.backup.json
+data/icons/
+data/details/
+
+# Per-user files
+overlay.log
+window_state.json
+backup*/
