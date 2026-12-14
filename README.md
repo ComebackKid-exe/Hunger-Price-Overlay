@@ -5,11 +5,17 @@ the total for the stack, and (if you've recorded them) which vendor pays the mos
 
 It works only by looking at the screen: it takes a screenshot around your mouse, reads the
 tooltip with OCR (text recognition, which runs offline) and looks the name up in a price list. It never reads or
-changes the game's memory or files. Even so, HUNGER uses Easy Anti-Cheat and GOOD FUN CORP
-hasn't said anything public about third-party tools, so use it at your own risk.
+changes the game's memory or files.
 
+> **Unofficial tool. Use at your own risk.**
 > This is a fan-made tool. It is not affiliated with or endorsed by GOOD FUN CORP,
-> MetaForge or HUNGER Companion.
+> MetaForge or HUNGER Companion, and GOOD FUN CORP has not approved it.
+> HUNGER's EULA is broad: it forbids using "any program, script, macro, or client-side hack"
+> to cheat (clause 18.1) and combining third-party software or add-ons with the game
+> (clause 4.2.5), and breaches can lead to account suspension or termination. This app only
+> reads the screen and draws its own window, but GOOD FUN CORP decides how its terms apply,
+> not us. HUNGER also uses Easy Anti-Cheat. By using this app you accept any risk to your
+> account. Read the EULA yourself: https://store.steampowered.com/eula/1752080_eula_0
 
 ## Download (easiest)
 
@@ -72,9 +78,13 @@ When you hover an item, the overlay adds a **Best drop** line, and the stats win
 chance of getting **at least one** from a single container opened or enemy killed, which
 accounts for how many items that source gives (shown in brackets).
 
-The numbers come from `data\hunger_loot_rates.json`, extracted from the game's own loot
-tables (files dated 2026-12-10). It needs regenerating after game patches that change
-loot. Crafted, quest and vendor-only items show "Not in any loot table".
+**This feature needs a data file that is not included.** The drop chances come from
+`data\hunger_loot_rates.json`, which was calculated from HUNGER's own loot tables. Because
+that data was taken from the game files, it is not distributed with this app. Without the
+file the app runs normally and simply leaves out the Best drop line and the Where to find
+section. If you have your own copy, put it in the `data` folder next to the app and press
+Ctrl+F8 (or restart). It needs updating after game patches that change loot.
+Crafted, quest and vendor-only items show "Not in any loot table".
 
 Container names are the ones players see. Each internal loot source was matched to
 hunger-companion.com's container pages (same items, same odds, same items per search).
@@ -195,8 +205,8 @@ When an item has rows there, the overlay shows the average of those prices, plus
 
 - Item values, icons and item details: MetaForge's HUNGER database
   (https://metaforge.app/hunger), downloaded by the app at run time.
-- Drop chances: calculated from HUNGER's own loot tables. Container names matched using
-  HUNGER Companion (https://hunger-companion.com).
+- Drop chances (optional, data file not included): calculated from HUNGER's own loot tables.
+  Container names matched using HUNGER Companion (https://hunger-companion.com).
 - `data/words.txt.gz` (used to fix words OCR runs together) comes from the
   wordninja project by Derek Anderson, MIT licence. See THIRD_PARTY_NOTICES.md.
 
