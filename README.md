@@ -10,10 +10,7 @@ changes the game's memory or files.
 > **Unofficial tool. Use at your own risk.**
 > This is a fan-made tool. It is not affiliated with or endorsed by GOOD FUN CORP,
 > MetaForge or HUNGER Companion, and GOOD FUN CORP has not approved it.
-> HUNGER's EULA is broad: it forbids using "any program, script, macro, or client-side hack"
-> to cheat (clause 18.1) and combining third-party software or add-ons with the game
-> (clause 4.2.5), and breaches can lead to account suspension or termination. This app only
-> reads the screen and draws its own window, but GOOD FUN CORP decides how its terms apply,
+> This app only reads the screen and draws its own window, but GOOD FUN CORP decides how its terms apply,
 > not us. HUNGER also uses Easy Anti-Cheat. By using this app you accept any risk to your
 > account. Read the EULA yourself: https://store.steampowered.com/eula/1752080_eula_0
 
