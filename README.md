@@ -75,13 +75,9 @@ When you hover an item, the overlay adds a **Best drop** line, and the stats win
 chance of getting **at least one** from a single container opened or enemy killed, which
 accounts for how many items that source gives (shown in brackets).
 
-**This feature needs a data file that is not included.** The drop chances come from
-`data\hunger_loot_rates.json`, which was calculated from HUNGER's own loot tables. Because
-that data was taken from the game files, it is not distributed with this app. Without the
-file the app runs normally and simply leaves out the Best drop line and the Where to find
-section. If you have your own copy, put it in the `data` folder next to the app and press
-Ctrl+F8 (or restart). It needs updating after game patches that change loot.
-Crafted, quest and vendor-only items show "Not in any loot table".
+The numbers come from `data\hunger_loot_rates.json`, extracted from the game's own loot
+tables (files dated 2026-12-10). It needs regenerating after game patches that change
+loot. Crafted, quest and vendor-only items show "Not in any loot table".
 
 Container names are the ones players see. Each internal loot source was matched to
 hunger-companion.com's container pages (same items, same odds, same items per search).
@@ -202,7 +198,7 @@ When an item has rows there, the overlay shows the average of those prices, plus
 
 - Item values, icons and item details: MetaForge's HUNGER database
   (https://metaforge.app/hunger), downloaded by the app at run time.
-- Drop chances (optional, data file not included): calculated from HUNGER's own loot tables.
+- Drop chances: calculated from HUNGER's own loot tables.
   Container names matched using HUNGER Companion (https://hunger-companion.com).
 - `data/words.txt.gz` (used to fix words OCR runs together) comes from the
   wordninja project by Derek Anderson, MIT licence. See THIRD_PARTY_NOTICES.md.

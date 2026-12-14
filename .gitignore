@@ -20,6 +20,3 @@ data/details/
 overlay.log
 window_state.json
 backup*/
-
-# Loot rates taken from the game files - not redistributed (see README)
-data/hunger_loot_rates.json

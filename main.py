@@ -2,7 +2,7 @@
 
 Screen-reading only: it takes a screenshot around the mouse, reads the tooltip text
 with OCR and looks the name up in data/items.json. Drop sources come from
-data/hunger_loot_rates.json if present (not distributed; see README). It never reads or changes
+data/hunger_loot_rates.json (the game's own loot tables). It never reads or changes
 the game's memory or files.
 
 Hotkeys:  F8 = overlay on/off     Ctrl+F8 = reload prices     Ctrl+Shift+F8 = quit
